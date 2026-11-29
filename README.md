@@ -87,17 +87,21 @@ To build **impactful dashboards and data solutions** that solve real-world busin
 
 
 
+
 <!-- ================= GITHUB ACTIVITY & STREAK ================= -->
 
-<h2 align="center">GitHub Activity & Streak</h2>
+<h2 align="center">🔥 GitHub Activity & Streak</h2>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=TusharBagle"
-       width="100%"
-       alt="Tushar Bagle GitHub Streak"/>
+  <img
+    src="https://streak-stats.demolab.com/?user=TusharBagle&theme=tokyonight&hide_border=true&background=00000000"
+    width="100%"
+    alt="Tushar Bagle GitHub Streak"
+  />
 </p>
 
 <!-- ============================================================ -->
+
 
 
 
