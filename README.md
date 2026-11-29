@@ -85,13 +85,46 @@ To build **impactful dashboards and data solutions** that solve real-world busin
 
 ---
 
-# GitHub Activity & Streak
+
+<!-- ================= GITHUB ACTIVITY & STREAK ================= -->
+
+<h2 align="center">🔥 GitHub Activity & Streak</h2>
 
 <p align="center">
-&#x20;
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=TusharBagle&theme=tokyonight&hide_border=true" width="100%" alt="Tushar Bagle GitHub Streak"/>
-&#x20;
+  <img
+    src="https://github-readme-streak-stats.demolab.com/?user=TusharBagle&theme=tokyonight&hide_border=true&border_radius=15&background=1A1B27&stroke=30363D&ring=58A6FF&fire=BB86FC&currStreakNum=BB86FC&sideNums=58A6FF&currStreakLabel=BB86FC&sideLabels=58A6FF&dates=2DD4BF"
+    width="100%"
+    alt="Tushar Bagle GitHub Streak"
+  />
 </p>
+
+<h3 align="center">📈 Contribution Activity Graph</h3>
+
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=TusharBagle&bg_color=1A1B27&color=70A5FD&line=BB86FC&point=2DD4BF&area=true&hide_border=true&radius=12"
+    width="100%"
+    alt="Tushar Bagle Contribution Graph"
+  />
+</p>
+
+<h3 align="center">💻 GitHub Statistics</h3>
+
+<p align="center">
+  <img
+    height="180"
+    src="https://github-readme-stats.vercel.app/api?username=TusharBagle&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
+    alt="GitHub Statistics"
+  />
+
+  <img
+    height="180"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=TusharBagle&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Top Languages"
+  />
+</p>
+
+<!-- ============================================================ -->
 
 --- 
 
