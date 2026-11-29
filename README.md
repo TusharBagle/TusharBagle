@@ -85,13 +85,21 @@ To build **impactful dashboards and data solutions** that solve real-world busin
 
 ---
 
-# GitHub Activity & Streak
+
+<!-- ================= GITHUB ACTIVITY & STREAK ================= -->
+
+<h2 align="center">🔥 GitHub Activity & Streak</h2>
 
 <p align="center">
-&#x20;
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=TusharBagle&theme=tokyonight&hide_border=true" width="100%" alt="Tushar Bagle GitHub Streak"/>
-&#x20;
+  <img
+    src="https://github-readme-streak-stats.demolab.com/?user=TusharBagle&theme=tokyonight&hide_border=true&background=1A1B27&stroke=30363D&ring=58A6FF&fire=BB86FC&currStreakNum=BB86FC&sideNums=58A6FF&currStreakLabel=BB86FC&sideLabels=58A6FF&dates=2DD4BF&border_radius=12"
+    width="100%"
+    alt="Tushar Bagle GitHub Activity and Streak"
+  />
 </p>
+
+<!-- ============================================================ -->
+
 
 --- 
 
