@@ -1,9 +1,4 @@
 <!-- ===================== PROFILE BANNER ===================== -->
-
-<p align="center">
-  <img src="assets/banner.png" width="100%" alt="Tushar Bagle Banner">
-</p>
-
 <h1 align="center">Hi 👋, I'm Tushar Bagle</h1>
 
 <h3 align="center">
